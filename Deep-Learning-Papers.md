@@ -1,2 +1,1 @@
-Understanding convolutional Network:
-paper
+Understanding convolutional Network: [paper](https://www.cs.toronto.edu/~ranzato/publications/taigman_cvpr14.pdf)
